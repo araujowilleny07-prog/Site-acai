@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Açaiteria Mãe e Filho</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Açaiteria Mãe e Filho</h1>
+</header>
+
+<section class="banner">
+  <div class="overlay"></div>
+  <div class="banner-content">
+    <h2>Açaí de Verdade 🍧</h2>
+    <p>Monte seu pedido rápido e fácil</p>
+  </div>
+</section>
+
+<main class="container">
+  <h2>Cardápio</h2>
+
+  <div class="menu">
+    <label><input type="checkbox" data-preco="12" value="Açaí Tradicional">Açaí Tradicional <span>R$12</span></label>
+    <label><input type="checkbox" data-preco="12" value="Casadinho">Casadinho <span>R$12</span></label>
+    <label><input type="checkbox" data-preco="12" value="Cupuaçu">Cupuaçu <span>R$12</span></label>
+    <label><input type="checkbox" data-preco="12" value="Sorvete">Sorvete <span>R$12</span></label>
+    <label><input type="checkbox" data-preco="13" value="Açaí com Sorvete">Açaí com Sorvete <span>R$13</span></label>
+    <label><input type="checkbox" data-preco="20" value="Batidinha">Batidinha <span>R$20</span></label>
+    <label><input type="checkbox" data-preco="18" value="Garrafinha Tradicional">Garrafinha Tradicional <span>R$18</span></label>
+    <label><input type="checkbox" data-preco="18" value="Ninho com Nutella">Ninho com Nutella <span>R$18</span></label>
+  </div>
+
+  <h3>Adicionais</h3>
+  <div class="menu">
+    <label><input type="checkbox" data-preco="2" value="Granola">Granola <span>+R$2</span></label>
+    <label><input type="checkbox" data-preco="3" value="Leite Ninho">Leite Ninho <span>+R$3</span></label>
+    <label><input type="checkbox" data-preco="3" value="Nutella">Nutella <span>+R$3</span></label>
+    <label><input type="checkbox" data-preco="2" value="Leite Condensado">Leite Condensado <span>+R$2</span></label>
+  </div>
+
+  <div class="total-box">
+    <h2 id="total">R$ 0,00</h2>
+  </div>
+
+  <button class="order-btn" onclick="enviarWhatsApp()">Finalizar Pedido</button>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Açaí Express</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Açaí Express</h1>
+</header>
+
+<div class="banner">
+  <h2>O melhor açaí da cidade!</h2>
+  <button class="btn" onclick="mostrarCardapio()">Fazer Pedido</button>
+</div>
+
+<div class="container" id="cardapio" style="display:none">
+  <h2>Cardápio</h2>
+
+  <div class="card">
+    <h3>Açaí Tradicional</h3>
+    <label>Tamanho:</label>
+    <select id="tamanho">
+      <option value="10">300ml - R$10</option>
+      <option value="15">500ml - R$15</option>
+      <option value="20">700ml - R$20</option>
+    </select>
+
+    <br><br>
+    <label>Complementos:</label><br>
+    <input type="checkbox" value="Granola"> Granola<br>
+    <input type="checkbox" value="Leite Condensado"> Leite Condensado<br>
+    <input type="checkbox" value="Banana"> Banana<br>
+
+    <br>
+    <label>Quantidade:</label>
+    <input type="number" id="quantidade" value="1" min="1">
+
+    <br><br>
+    <button class="btn" onclick="adicionarPedido()">Adicionar</button>
+  </div>
+
+  <div class="card">
+    <h3>Resumo do Pedido</h3>
+    <p id="resumo"></p>
+    <h3>Total: R$ <span id="total">0</span></h3>
+    <button class="btn" onclick="enviarWhatsApp()">Enviar Pedido</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
